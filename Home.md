@@ -1,6 +1,6 @@
 Welcome to the PanoramaMaker wiki!
 
-The code of this program has the beginning in a lecture of the TU Berlin called 'Photogrammetric Computer Vision'. In exercise 2 we have to create a program that gets a number of images and give the possibility to combine these images to one, a panorama image.
+The code of this program has the beginning in a lecture of the TU Berlin called 'Photogrammetric Computer Vision'. In exercise 2 we have to create a program that gets a number of images and give the possibility to combine these images to one, a panorama image. The program based on C++ and openCV and uses Cmake.
 
 From this code snippet we create a complete program to load images, combine images automatically or not, change the range of colour of the images for a better result, change the size of the resulting image and save it on your system.
 
